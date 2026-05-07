@@ -1,0 +1,28 @@
+# Unity generated files
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Unity Asset Store Tools
+AssetStoreTools*
+
+# Visual Studio cache directory
+.vs/
+
+# Rider
+.idea/
+
+# API Keys and secrets
+**/APIKeys.cs
+**/*APIKey*.txt
+**/.env
+**/secrets.json
+
+# OS generated
+.DS_Store
+Thumbs.db
+</contents>
